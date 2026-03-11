@@ -202,16 +202,4 @@ The application displays:
 * Add multiple person detection
 * Add animations and effects
 
----
 
-## 👩‍💻 Author
-
-**Subhi Maheshwari**
-
-College Project – Pose Detection using PoseNet
-
----
-
-## 📜 License
-
-This project is for educational and learning purposes.
